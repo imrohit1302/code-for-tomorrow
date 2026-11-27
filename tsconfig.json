@@ -21,6 +21,6 @@
     "forceConsistentCasingInFileNames": true,
     "sourceMap": true
   },
-  "include": ["src/**/*.ts", "tests/**/*.ts", "vitest.config.mts"],
+  "include": ["src/**/*.ts"],
   "exclude": ["node_modules", "dist"]
 }
